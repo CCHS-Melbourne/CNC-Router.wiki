@@ -85,7 +85,7 @@ Settings:
 
 G-code is a common language used for controlling CNC machines of all types, including Bessie. It's saved in a basic text format which is relatively easy to read. It is very useful to have a basic understanding of how it works, and to know the most common commands.
 
-A [useful article](https://howtomechatronics.com/tutorials/g-code-explained-list-of-most-important-g-code-commands/) explaining GCode structure and usage.
+A [useful article](https://howtomechatronics.com/tutorials/g-code-explained-list-of-most-important-g-code-commands/) explaining G-code structure and usage.
 
 G-code can be entered directly into the Mach3 terminal.
 
