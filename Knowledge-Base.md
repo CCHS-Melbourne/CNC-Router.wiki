@@ -12,6 +12,20 @@ Recommended Toolchain: Fusion 360 -> Mach3
 
 # Known issues
 
+### RPM
+
+The input value will not match the output speed. The relationship is non-linear.
+
+The spindle is rated to 21000 RPM
+
+Entering 13000 RPM will output 21000 RPM
+
+[[Graph of input vs output of RPM values]](https://github.com/CCHS-Melbourne/CNC-Large-Mill/blob/master/Wiki%20Resources/2018%20Doc/RPM%20Testing.jpg?raw=true)
+
+**Do not exceed maximum RPM**
+
+The spindle loses torque as RPM decreases - will cut best at high RPM (this is suboptimal).
+
 ### Losing zero position
 
 Bessie will lose accurate zero position under certain conditions. This currently makes operations with multiple tools or stock orientations very difficult.
@@ -31,20 +45,6 @@ If you turn G28 off in Fusion 360, a G53 command will be inserted in it's place.
 At the end of the code - with G53 on, the machine will retract to the clearance height, then take a beeline to machine home at fastmove speed, potentially crashing into any workholding tools on the way. To avoid this potential problem, learn what G28 safe retract is and how to use it.
 
 **Therefore: Turn of G28 safe retracts in your Fusion 360 post-processor.** With G28 turned off and without a G28.1 position set, Bessie will raise to clearance height at the end of an operation.
-
-### RPM
-
-The input value will not match the output speed. The relationship is non-linear.
-
-The spindle is rated to 21000 RPM
-
-Entering 13000 RPM will output 21000 RPM
-
-[[Graph of input vs output of RPM values]](https://github.com/CCHS-Melbourne/CNC-Large-Mill/blob/master/Wiki%20Resources/2018%20Doc/RPM%20Testing.jpg?raw=true)
-
-**Do not exceed maximum RPM**
-
-The spindle loses torque as RPM decreases - will cut best at high RPM (this is suboptimal).
 
 ***
 
