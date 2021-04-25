@@ -22,7 +22,7 @@ S10000 M3
 
 And then used the laser RPM gauge to measure the actual speed. Results are here. The differential is not a constant. It increases linearly with RPM and behaves strangely below about 4k rpm. Someone with better knowledge of variable speed drives may be able to correct this but  for now the proposed solution is to use the fusion 360 post processor to fix the gcode. i.e when the user wants 21000 rpm we will write 13000 to the gcode. We can also tweak the post processor to limit the max rpm to 24000 which is the max rpm of the spindle.
 
-![RPM Graph](https://github.com/PancakeLegend/Bessie/blob/main/Wiki%20Resources/2018%20Doc/RPM%20Testing.jpg)
+![RPM Graph](https://github.com/CCHS-Melbourne/CNC-Large-Mill/blob/master/Wiki%20Resources/2018%20Doc/RPM%20Testing.jpg)
 
 ## Mach 3 Auto Zero
 
