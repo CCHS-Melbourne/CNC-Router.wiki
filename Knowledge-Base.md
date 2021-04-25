@@ -81,7 +81,7 @@ Settings:
 
 ***
 
-### G-code:
+## G-code:
 
 S2000 M3
 
@@ -93,6 +93,10 @@ M5 = Stop
 
 
 G28.1 = Set G28 Home position
+
+A [useful article](https://howtomechatronics.com/tutorials/g-code-explained-list-of-most-important-g-code-commands/) explaining GCode structure and usage.
+
+Gcode can be entered directly into the Mach3 terminal.
 
 ***
 
