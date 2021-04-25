@@ -14,8 +14,9 @@ Recommended Toolchain: Fusion 360 -> Mach3
 
 ### Losing zero position:
 
-Bessie will lose accurate zero position if allowed to complete an operation. There is something in the end of the gcode produced by Fusion 360 that causes the router to attempt to home with inconsistant results. This currently makes operations with multiple tools or stock orientations very difficult. Potential fix: The Fusion 360 postprocessor needs to be changed, returning to Soft Home at an appropriate Z clearance height would be a reasonable end behaviour.
-Mostly fixed by turning off G28 Safe Retracts
+Bessie will lose accurate zero position under certain conditions. This currently makes operations with multiple tools or stock orientations very difficult.
+
+Improved by turning off G28 Safe Retracts at the end of routines, however triggering the estop by opening the doors may be a contributing factor.
 
 ### Data Starving:
 
