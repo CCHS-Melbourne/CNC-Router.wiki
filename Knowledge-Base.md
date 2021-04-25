@@ -12,17 +12,17 @@ Recommended Toolchain: Fusion 360 -> Mach3
 
 # Known issues
 
-### Losing zero position:
+### Losing zero position
 
 Bessie will lose accurate zero position under certain conditions. This currently makes operations with multiple tools or stock orientations very difficult.
 
 Improved by turning off G28 Safe Retracts at the end of routines, however triggering the estop by opening the doors may be a contributing factor.
 
-### Data Starving:
+### Data Starving
 
 If you feed gcode to Bessie faster than she's able to process it, Mach 3 will compensate by slowing down the feed rate. This is most apparent when performing adaptive clearing with complex curves and tight tolerances. The many short segments of lines are too much for the router to handle. To overcome this issue decrease tolerances in Fusion 360 to 0.5, this will produce less data intensive curves. The reduced tolerance is not an issue for adaptive clearing when the goal is to remove bulk material as quickly as possible. This may become problematic for performing finishing passes at optimal feedrates.
 
-### G28 Safe retract:
+### G28 Safe retract
 
 G28.1 is the command to set the G28 position.
 With it turned on in post process but not set on the machine, the machine will go to machine home at the start and end of any job. This is very slow. If you do set it, it goes to a convenient safe place of your choosing.
@@ -32,7 +32,7 @@ At the end of the code - with G53 on, the machine will retract to the clearance 
 
 **Therefore: Turn of G28 safe retracts in your Fusion 360 post-processor.** With G28 turned off and without a G28.1 position set, Bessie will raise to clearance height at the end of an operation.
 
-### RPM:
+### RPM
 
 The input value will not match the output speed. The relationship is non-linear.
 
@@ -48,7 +48,7 @@ The spindle loses torque as RPM decreases - will cut best at high RPM (this is s
 
 ***
 
-## On procedure:
+## On procedure
 
 1. Turn on Bessie at the power point
 
@@ -68,7 +68,7 @@ The spindle loses torque as RPM decreases - will cut best at high RPM (this is s
 
 ***
 
-### Motor Tuning:
+### Motor Tuning
 
 These settings have been set to optimise for smooth(er) operation around corners. Consider this a coarse calibration. Prior to adjustment, toolpaths around corners were jerky and violent.
 
@@ -82,7 +82,7 @@ Settings:
 
 ***
 
-## G-code:
+## G-code
 
 G-code is a common language used for controlling CNC machines of all types, including Bessie. It's saved in a basic text format which is relatively easy to read. It is very useful to have a basic understanding of how it works, and to know the most common commands.
 
@@ -104,7 +104,7 @@ G28.1 X## Y## Z## = Set G28 Home position
 
 ## Feeds and Speeds
 
-### Aluminium:
+### Aluminium
 
 6mm 2 Flute flat endmill. 
 
@@ -112,19 +112,19 @@ Feedrate: 4000mm/min
 
 Optimal Load: 0.8mm 
 
-### Carbon Fiber:
+### Carbon Fiber
 
 1.5mm Serrated edge mill
 
 1.75mm 2-flute
 
-### Acrylic:
+### Acrylic
 
 Keep it slow. 1000mm/m or less to avoid chipout.
 
 ***
 
-## Coolant:
+## Coolant
 
 Bessie is currently set up with an MQL (Minimum Quantity Lubricant) coolant setup. The system provides a limited mist of coolant at the tool and part through a nozzle. A venturi spray mist block (thanks Phil) is mounted next to the spindle. As air from the compressor passes through the block, it draws coolant into the block and expels it out through the nozzle as a mist. A thumb-screw controls the air flow and subsequent mist characteristics. Only a limited amount of fluid is required to provide adequate cooling, you should be looking for a consistent low flow when setting the flow rate.
   
