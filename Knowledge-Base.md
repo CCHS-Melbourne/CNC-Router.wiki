@@ -39,7 +39,7 @@ The spindle is rated to 21000 RPM
 
 Entering 13000 RPM will output 21000 RPM
 
-[[Graph of input vs output of RPM values]](https://raw.githubusercontent.com/PancakeLegend/Bessie/main/Wiki%20Resources/2018%20Doc/RPM%20Testing.jpg)
+[[Graph of input vs output of RPM values]](https://github.com/CCHS-Melbourne/CNC-Large-Mill/blob/master/Wiki%20Resources/2018%20Doc/RPM%20Testing.jpg?raw=true)
 
 **Do not exceed maximum RPM**
 
