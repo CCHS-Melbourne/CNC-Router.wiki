@@ -1,3 +1,5 @@
+<sup>Hi, Connor!</sup>
+
 ## Intro
 
 Document to track progress / changes on Bessie
