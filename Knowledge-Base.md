@@ -10,7 +10,7 @@ Recommended Toolchain: Fusion 360 -> Mach3
 
 ***
 
-## Known issues:
+# Known issues
 
 ### Losing zero position:
 
