@@ -118,7 +118,7 @@ Keep it slow. 1000mm/m or less to avoid chipout.
 
 ***
 
-### Coolant:
+## Coolant:
 
 Bessie is currently set up with an MQL (Minimum Quantity Lubricant) coolant setup. The system provides a limited mist of coolant at the tool and part. A venturi spray mist block (thanks Phil) is mounted next to the spindle. As air passes through the block, it draws coolant into the block and expels it as a mist. A thumb-screw controls the air flow and subsequent mist density.
   
