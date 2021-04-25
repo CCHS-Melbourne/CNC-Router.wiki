@@ -97,7 +97,7 @@ M3 = Start
 
 M5 = Stop
 
-G28.1 = Set G28 Home position
+G28.1 X## Y## Z## = Set G28 Home position
 
 ***
 
