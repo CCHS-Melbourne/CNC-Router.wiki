@@ -44,7 +44,7 @@ G53 Goto machine zero
 If you turn G28 off in Fusion 360, a G53 command will be inserted in it's place. This allows you to start a job from wherever the machine is located and it will take the shortest path to 0,0,0 then start the job.
 At the end of the code - with G53 on, the machine will retract to the clearance height, then take a beeline to machine home at fastmove speed, potentially crashing into any workholding tools on the way. To avoid this potential problem, learn what G28 safe retract is and how to use it.
 
-**Therefore: Turn of G28 safe retracts in your Fusion 360 post-processor.** With G28 turned off and without a G28.1 position set, Bessie will raise to clearance height at the end of an operation.
+**Therefore: Turn off G28 safe retracts in your Fusion 360 post-processor.** With G28 turned off and without a G28.1 position set, Bessie will raise to clearance height at the end of an operation. Add M5 at the end of the G-code to then stop the spindle.
 
 ***
 
