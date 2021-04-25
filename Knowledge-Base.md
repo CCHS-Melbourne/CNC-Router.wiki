@@ -1,0 +1,125 @@
+# Bessie 101
+
+Bed size: 600x900mm ??(Check)
+
+Spindle power:
+
+Control Software: Mach3
+
+Recommended Toolchain: Fusion 360 -> Mach3
+
+***
+
+## Known issues:
+
+### Losing zero position:
+
+Bessie will lose accurate zero position if allowed to complete an operation. There is something in the end of the gcode produced by Fusion 360 that causes the router to attempt to home with inconsistant results. This currently makes operations with multiple tools or stock orientation impossible. Potential fix: The Fusion 360 postprocessor needs to be changed, returning to Soft Home at an appropriate Z clearance height would be a reasonable end behaviour.
+Mostly fixed by turning off G28 Safe Retracts
+
+### Data Starving:
+
+If you feed gcode to Bessie faster than she's able to process it, Mach 3 will compensate by slowing down the feed rate. This is most apparent when performing adaptive clearing with complex curves and tight tolerances. The many short segments of lines are too much for the router to handle. To overcome this issue decrease tolerances in Fusion 360 to 0.5, this will produce less data intensive curves. The reduced tolerance is not an issue for adaptive clearing when the goal is to remove bulk material as quickly as possible. This may become problematic for performing finishing passes at optimal feedrates.
+
+### G28 Safe retract:
+
+G28.1 is the command to set the G28 position.
+With it turned on in post process but not set on the machine, the machine will go to machine home at the start and end of any job. This is very slow. If you do set it, it goes to a convenient safe place of your choosing.
+G53 Goto machine zero
+If you turn G28 off in Fusion 360, a G53 command will be inserted in it's place. This allows you to start a job from wherever the machine is located and it will take the shortest path to 0,0,0 then start the job.
+At the end of the code - with G53 on, the machine will retract to the clearance height, then take a beeline to machine home at fastmove speed, potentially crashing into any workholding tools on the way. To avoid this potential problem, learn what G28 safe retract is and how to use it.
+
+**Therefore: Turn of G28 safe retracts in your Fusion 360 post-processor.** With G28 turned off and without a G28.1 position set, Bessie will raise to clearance height at the end of an operation.
+
+### RPM:
+
+The input value will not match the output speed. The relationship is non-linear.
+
+The spindle is rated to 21000 RPM
+
+Entering 13000 RPM will output 21000 RPM
+
+[[Graph of input vs output of RPM values]](https://raw.githubusercontent.com/PancakeLegend/Bessie/main/Wiki%20Resources/2018%20Doc/RPM%20Testing.jpg)
+
+**Do not exceed maximum RPM**
+
+The spindle loses torque as RPM decreases - will cut best at high RPM (this is suboptimal).
+
+***
+
+## On procedure:
+
+1. Turn on Bessie at the power point
+
+2. Load Mach3 on the laptop using the 'Bessie' profile
+
+    This profile includes the configuration for Bessie. Without this profile, Bessie will not function well. 
+
+3. Make sure that the bed is clear of obstructions
+
+    If you proceed in the next step to home all axis, the head will take the most direct path to 0 on each axis regardless of what is on the bed. Make sure that nothing is in the router's path.
+
+4. Home all axis
+
+    Without homing, Bessie will assume that wherever she is when turned on is 0,0,0. 'Soft limits' typically prevent the steppers from driving past the physical limits of the machine. If you run code without first homing, soft limits will not be correctly applied. Crashes into the bed and beyond X-Max and Y-Max become possible.
+
+    It is good practice to first home the Z-Axis so that the head is out of the way of any work-holding equipment. Because the homing speed is very slow, you can drive the head near to the home points manually before homing to save time.
+
+***
+
+### Motor Tuning:
+
+These settings have been set to optimise for smooth(er) operation around corners. Consider this a coarse calibration. Prior to adjustment, toolpaths around corners were jerky and violent.
+
+Settings:
+
+| Steps Per | Velocity | Acceleration | |
+| -- | -- | -- | -- |
+| 160 | 8000 | 1000 | = Bad - Judder on start and stop |
+| 160 |	8000 | 250 | = Good - Smooth acceleration on jog
+| 160 |	8000 | 175 | = Best - Smooth acceleration, no judder. (May need to reduce Acceleration further)
+
+***
+
+### G-code:
+
+S2000 M3
+
+S2000 = set spindle speed to 2000rpm
+
+M3 = Start
+
+M5 = Stop
+
+
+G28.1 = Set G28 Home position
+
+***
+
+## Feeds and Speeds
+
+### Aluminium:
+
+6mm 2 Flute flat endmill. 
+
+Feedrate: 4000mm/min
+
+Optimal Load: 0.8mm 
+
+### Carbon Fiber:
+
+1.5mm Serrated edge mill
+
+1.75mm 2-flute
+
+### Acrylic:
+
+Keep it slow. 1000mm/m or less to avoid chipout.
+
+***
+
+### Coolant:
+
+Bessie is currently set up with an MQL (Minimum Quantity Lubricant) coolant setup. The system provides a limited mist of coolant at the tool and part. A venturi spray mist block (thanks Phil) is mounted next to the spindle. As air passes through the block, it draws coolant into the block and expels it as a mist. A thumb-screw controls the air flow and subsequent mist density.
+  
+The change was made to allow for wood to be cut on the router. Previously organic material could not be cut due as it would foul the cycled flood coolant system. MQL has no such limitation because the coolant is not cycled.
