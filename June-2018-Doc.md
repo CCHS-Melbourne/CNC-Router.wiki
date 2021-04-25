@@ -8,10 +8,10 @@ Today we completed the coolant loop. There was pre mixed coolant (7.5%) in the r
 
 As of right now the coolant pump is turned on manually. There are additional outputs available on the Mach3 controller board and we want to use a 220v relay to turn on / off the coolant using Mach3 / Gcode. Coming Soon...
 
-![Coolant Pump](https://github.com/PancakeLegend/Bessie/blob/main/Wiki%20Resources/2018%20Doc/Coolant%20Pump.jpg)
-![Coolant Drain](https://github.com/PancakeLegend/Bessie/blob/main/Wiki%20Resources/2018%20Doc/Coolant%20Drain.jpg)
-![Coolant Nozzle](https://github.com/PancakeLegend/Bessie/blob/main/Wiki%20Resources/2018%20Doc/Coolant%20Nozzle.jpg)
-![Routing](https://github.com/PancakeLegend/Bessie/blob/main/Wiki%20Resources/2018%20Doc/Routing%2001.jpg)
+![Coolant Pump](https://github.com/CCHS-Melbourne/CNC-Large-Mill/blob/master/Wiki%20Resources/2018%20Doc/Coolant%20Pump.jpg)
+![Coolant Drain](https://github.com/CCHS-Melbourne/CNC-Large-Mill/blob/master/Wiki%20Resources/2018%20Doc/Coolant%20Drain.jpg)
+![Coolant Nozzle](https://github.com/CCHS-Melbourne/CNC-Large-Mill/blob/master/Wiki%20Resources/2018%20Doc/Coolant%20Nozzle.jpg)
+![Routing](https://github.com/CCHS-Melbourne/CNC-Large-Mill/blob/master/Wiki%20Resources/2018%20Doc/Routing%2001.jpg)
 
 
 ## RPM
