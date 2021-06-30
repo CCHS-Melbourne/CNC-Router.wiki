@@ -48,7 +48,7 @@ At the end of the code - with G53 on, the machine will retract to the clearance 
 
 ***
 
-### On procedure
+# On procedure
 
 1. Turn on Bessie at the power point
 
@@ -68,7 +68,7 @@ At the end of the code - with G53 on, the machine will retract to the clearance 
 
 ***
 
-### Motor Tuning
+# Motor Tuning
 
 These settings have been set to optimise for smooth(er) operation around corners. Consider this a coarse calibration. Prior to adjustment, toolpaths around corners were jerky and violent.
 
@@ -82,7 +82,7 @@ Settings:
 
 ***
 
-## G-code
+# G-code
 
 G-code is a common language used for controlling CNC machines of all types, including Bessie. It's saved in a basic text format which is relatively easy to read. It is very useful to have a basic understanding of how it works, and to know the most common commands.
 
@@ -124,7 +124,7 @@ Keep it slow. 1000mm/m or less to avoid chipout.
 
 ***
 
-## Coolant
+# Coolant
 
 Bessie is currently set up with an MQL (Minimum Quantity Lubricant) coolant setup. The system provides a limited mist of coolant at the tool and part through a nozzle. A venturi spray mist block (thanks Phil) is mounted next to the spindle. As air from the compressor passes through the block, it draws coolant into the block and expels it out through the nozzle as a mist. A thumb-screw controls the air flow and subsequent mist characteristics. Only a limited amount of fluid is required to provide adequate cooling, you should be looking for a consistent low flow when setting the flow rate.
   
