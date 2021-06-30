@@ -48,7 +48,7 @@ At the end of the code - with G53 on, the machine will retract to the clearance 
 
 ***
 
-## On procedure
+### On procedure
 
 1. Turn on Bessie at the power point
 
