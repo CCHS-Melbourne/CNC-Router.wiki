@@ -102,7 +102,7 @@ G28.1 X## Y## Z## = Set G28 Home position
 
 ***
 
-## Feeds and Speeds
+# Feeds and Speeds
 
 ### Aluminium
 
