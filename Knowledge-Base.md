@@ -68,6 +68,16 @@ At the end of the code - with G53 on, the machine will retract to the clearance 
 
 ***
 
+# Mach3
+
+Tab - Open jog control
+
+After each time the e-stop is triggered, the bottom most button on the estop needs to be pressed. The **Reset** button in the Mach3 interface then will need to be pressed a number of times to clear all errors. 
+
+If you pause a feed and then restart the code from the current position the spindle won't restart. Before restarting, manually enter the appropriate G-codes to start the spindle in the second tab.
+
+***
+
 # Motor Tuning
 
 These settings have been set to optimise for smooth(er) operation around corners. Consider this a coarse calibration. Prior to adjustment, toolpaths around corners were jerky and violent.
