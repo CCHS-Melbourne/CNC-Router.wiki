@@ -76,6 +76,8 @@ After each time the e-stop is triggered, the bottom most button on the estop nee
 
 If you pause a feed and then restart the code from the current position the spindle won't restart. Before restarting, manually enter the appropriate G-codes to start the spindle in the second tab.
 
+Feed rates and spindle speed can be easily controlled during operation. Be mindful of the 21000 RPM limit and associated known issue if increasing spindle speed.
+
 ***
 
 # Motor Tuning
