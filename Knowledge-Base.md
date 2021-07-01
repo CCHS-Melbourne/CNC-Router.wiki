@@ -1,8 +1,8 @@
 # Bessie 101
 
-Bed size: 600x900mm ??(Check)
+Bed size: 600x900mm (Check)
 
-Spindle power:
+Spindle power: 2HP (Check)
 
 Control Software: Mach3
 
