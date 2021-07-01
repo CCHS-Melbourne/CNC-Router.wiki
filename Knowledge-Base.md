@@ -116,6 +116,8 @@ G28.1 X## Y## Z## = Set G28 Home position
 
 # Feeds and Speeds
 
+Using tools with a Dia. greater than 6mm will quickly demonstrate Bessie's torque deficit. Consider 6mm Ø tools a functional maximum unless working with particularly soft materials. 
+
 ### Aluminium
 
 6mm 2 Flute flat endmill. 
@@ -132,7 +134,7 @@ Optimal Load: 0.8mm
 
 ### Acrylic
 
-Keep it slow. 1000mm/m or less to avoid chipout.
+Keep it slow. 1000mm/m or less to avoid chip-out.
 
 ***
 
