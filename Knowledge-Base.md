@@ -71,7 +71,11 @@ At the end of the code - with G53 on, the machine will retract to the clearance 
 
 # Fusion 360 Post Processor
 
-The 'Mach3Mill / mach3mill' profile is the closest match that we need to drive Bessie. The G-Code produced by this post-processor isn't perfect. It's close, but missing a few pieces to work properly.
+After creating your toolpaths in Fusion 360, they then need to be converted into G-Code that the router can read. This occurs via a script known as a post-processor.
+
+The 'Mach3Mill / mach3mill' post-processor in Fusion 360 is the closest match from the default options in F360 that will drive Bessie. The G-Code produced by this post-processor isn't perfect. It's close, but missing a few pieces to work properly.
+
+It is important when setting up your output to change the **G28 Safe Retract** setting to **'Clearance Height'**. At the end of a routine, Bessie will be instructed to go to wherever the G28 position is set. If it is not set, then the machine will rapid toward 0,0,0 instead regardless of what is in the way. 
 
 We _may soon_ have an improved post-processor that deals with some of these issues. It is located in the code section of the wiki.
 
