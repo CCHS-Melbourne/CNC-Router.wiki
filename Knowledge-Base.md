@@ -3,9 +3,7 @@
 Bed size: 500 x 800 x ~150mm
 
 [Spindle](https://raw.githubusercontent.com/CCHS-Melbourne/CNC-Router/master/Wiki%20Resources/Spindle%2024000RPM.jpg):
-    24000 RPM
-    2.2Kw
-    8.0A
+    24000 RPM,    2.2Kw,    8.0A
 
 Control Software: Mach3
 
