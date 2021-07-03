@@ -69,6 +69,18 @@ At the end of the code - with G53 on, the machine will retract to the clearance 
 
 ***
 
+#Fusion 360 Post Processor
+
+The 'Mach3Mill / mach3mill' profile is the closest match that we need to drive Bessie. The G-Code produced by this post-processor isn't perfect. It's close, but missing a few pieces to work properly.
+
+We _may soon_ have an improved post-processor that deals with some of these issues. It is located in the code section of the wiki.
+
+If you don't use the improved post-processor, and without manually changing the code, Bessie's initial move will be to make a b-line for the first operation from wherever the head is currently located. If that is at Z0, that path will be along the surface of the stock (assuming you set the Z0 at the surface of the stock). Therefore it is advised to raise the Z-height to around clearance height to avoid marking the surface or damaging the tool.
+
+At the end of the file, there should be an M5 (stop spindle) command which is absent. The GCode can be easily modified to include this.
+
+***
+
 # Mach3
 
 Tab - Open jog control
