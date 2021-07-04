@@ -89,7 +89,7 @@ G28.1 - Set the G28 location
 
 G28 - Go to safe retract location (or machine home if not set)
 
-G53 - Goto machine zero
+G53 - Goto machine home (0,0,0)
 
 Clearance Height - a set Z distance above the stock defined in your Fusion 360 project
 
