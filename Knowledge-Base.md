@@ -37,15 +37,21 @@ Improved by turning off G28 Safe Retracts at the end of routines, however trigge
 
 If you feed gcode to Bessie faster than she's able to process it, Mach 3 will compensate by slowing down the feed rate. This is most apparent when performing adaptive clearing with complex curves and tight tolerances. The many short segments of lines are too much for the router to process. To overcome this issue, decrease tolerances in Fusion 360 to 0.5, this will produce less data-intensive curves. The reduced tolerance is not an issue for adaptive clearing when the goal is to remove bulk material as quickly as possible. This may become problematic for performing finishing passes at optimal feedrates.
 
-### G28 Safe retract
+### Safe retract
 
-G28.1 is the command to set the G28 position.
-With it turned on in post process but not set on the machine, the machine will go to machine home at the start and end of any job. This is very slow. If you do set it, it goes to a convenient safe place of your choosing.
-G53 Goto machine zero
-If you turn G28 off in Fusion 360, a G53 command will be inserted in it's place. This allows you to start a job from wherever the machine is located and it will take the shortest path to 0,0,0 then start the job.
-At the end of the code - with G53 on, the machine will retract to the clearance height, then take a beeline to machine home at fastmove speed, potentially crashing into any workholding tools on the way. To avoid this potential problem, learn what G28 safe retract is and how to use it.
+G28.1 - command to set the G28 position.
 
-**Therefore: Turn off G28 safe retracts in your Fusion 360 post-processor.** With G28 turned off and without a G28.1 position set, Bessie will raise to clearance height at the end of an operation. Add M5 at the end of the G-code to then stop the spindle.
+G28 - Go to safe retract
+
+G53 - Goto machine zero
+
+Clearance Height - a Z distance above the stock defined in your Fusion 360 project 
+
+In the Fusion 360 post-processor setting, there is a setting for **'Safe Retracts'** which gives you the option of G28, G53, or Clearance Height. We typically use Clearance Height which will simply raise the spindle 15mm(default) above the work at the end of a job. You can then jog the head in the Mach3 interface to gain access to your piece. 
+
+With G28 selected in the post-processor but not set on the machine, or with G53 enabled, the machine will go to machine home at the end of any job. If you do set it, it goes to a convenient safe place of your choosing. This is of no advantage because typically, the gantry will obstruct access to your work in this position.
+
+You can define a G28 safe retract position with the G28.1 command. This will let you choose where the head moves to at the end of a job instead of machine home.
 
 ***
 
