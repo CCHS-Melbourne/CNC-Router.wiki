@@ -153,7 +153,9 @@ M3 = Start
 
 M5 = Stop
 
-G28.1 X## Y## Z## = Set G28 Home position
+G0 X## Y## Z## - Go to XYX location (absolute)
+
+G28.1 X## Y## Z## - Set G28 Home position
 
 G28 - Go to safe retract location (or machine home if not set)
 
