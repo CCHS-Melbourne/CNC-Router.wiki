@@ -33,7 +33,7 @@ Bessie will lose accurate zero position under certain conditions. This currently
 
 Triggering the estop by opening the doors may be a contributing factor.
 
-### Data Starving
+### Data Starvation
 
 If you feed G-Code to Bessie faster than she's able to process it, Mach 3 will compensate by slowing down the feed rate. This is most apparent when performing adaptive clearing with complex curves and tight tolerances. The many short segments of lines are too much for the router to process. To overcome this issue, decrease tolerances in Fusion 360 to 0.5, this will produce less data-intensive curves. The reduced tolerance is not an issue for adaptive clearing when the goal is to remove bulk material as quickly as possible. This may become problematic for performing finishing passes at optimal feedrates.
 
