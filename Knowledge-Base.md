@@ -101,7 +101,7 @@ G28 - Go to safe retract location (or machine home if not set)
 
 G53 - Goto machine home (0,0,0)
 
-Clearance Height - a set Z distance above the stock defined in your Fusion 360 project
+Clearance Height - Raise the spindle a set Z distance above the stock (defined in your Fusion 360 project)
 
 In the Fusion 360 post-processor interface, there is a setting for **'Safe Retracts'** which gives you the option of G28, G53, or Clearance Height. We typically use Clearance Height which will simply raise the spindle 15mm(default) above the work at the end of a job. You can then jog the head in the Mach3 interface to gain access to your piece. 
 
