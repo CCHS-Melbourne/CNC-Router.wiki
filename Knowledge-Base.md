@@ -63,6 +63,12 @@ A CNC mill runs a slower spindle with more torque which is much better for handl
 
     It is good practice to first home the Z-Axis so that the head is out of the way of any work-holding equipment. Because the homing speed is very slow, you can drive the head near to the home points manually before homing to save time.
 
+# Off Procedure
+
+1. Clean up your mess. Always try to leave the router in better condition than you found it.
+
+2. Turn off the power at the power point.
+
 ***
 
 # Fusion 360 Post Processor
