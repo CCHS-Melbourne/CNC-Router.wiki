@@ -17,9 +17,9 @@ Recommended Toolchain: Fusion 360 -> Mach3
 
 The input value will not match the output speed. The relationship is non-linear.
 
-The spindle is rated to 21000 RPM
+The spindle is rated to 24000 RPM
 
-Entering 13000 RPM will output 21000 RPM
+Entering 13000 RPM will output 21000 RPM (A limit we consider safe)
 
 [[Graph of input vs output of RPM values]](https://github.com/CCHS-Melbourne/CNC-Large-Mill/blob/master/Wiki%20Resources/2018%20Doc/RPM%20Testing.jpg?raw=true)
 
