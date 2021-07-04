@@ -83,6 +83,12 @@ If you don't use the improved post-processor, and without manually changing the 
 
 At the end of the file, there should be an M5 (stop spindle) command which is absent. The GCode can be easily modified to include this.
 
+### Fusion 360 - Location of Mach3 Post-Processor File:
+
+C:\Users\%username%\AppData\Local\Autodesk\Autodesk Fusion 360\CAM\cache\posts
+
+mach3mill.cps
+
 ***
 
 # Mach3
