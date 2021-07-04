@@ -31,7 +31,7 @@ The spindle loses torque as RPM decreases - will cut "best" at high RPM, though 
 
 Bessie will lose accurate zero position under certain conditions. This currently makes operations with multiple tools or stock orientations very difficult.
 
-Improved by turning off G28 Safe Retracts at the end of routines, however triggering the estop by opening the doors may be a contributing factor.
+Triggering the estop by opening the doors may be a contributing factor.
 
 ### Data Starving
 
