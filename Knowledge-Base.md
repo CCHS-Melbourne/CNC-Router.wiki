@@ -39,10 +39,6 @@ If you feed gcode to Bessie faster than she's able to process it, Mach 3 will co
 
 ***
 
-
-
-***
-
 # On procedure
 
 1. Turn on Bessie at the power point
