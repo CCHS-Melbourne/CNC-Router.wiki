@@ -81,7 +81,7 @@ mach3mill.cps
 
 ## Safe Retract
 
-! The default is G28, you likely don't want G28.
+! The default is G28, you likely don't want G28 (yet).
 
 G28.1 - Set the G28 location
 
