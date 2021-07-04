@@ -33,11 +33,11 @@ Bessie will lose accurate zero position under certain conditions. This currently
 
 Triggering the estop by opening the doors may be a contributing factor.
 
-### Data Starvation
+### Data starvation
 
 If you feed G-Code to Bessie faster than she's able to process it, Mach 3 will compensate by slowing down the feed rate. This is most apparent when performing adaptive clearing with complex curves and tight tolerances. The many short segments of lines are too much for the router to process. To overcome this issue, decrease tolerances in Fusion 360 to 0.5, this will produce less data-intensive curves. The reduced tolerance is not an issue for adaptive clearing when the goal is to remove bulk material as quickly as possible. This may become problematic for performing finishing passes at optimal feedrates.
 
-### Bessie is Not a Mill
+### Bessie is not a mill
 
 The primary difference between a router and a mill is spindle speed and rigidity of the machine. A router typically has a higher spindle speed and is generally more appropriate for softer materials. As such, Bessie is not well equipped to handle aluminium. Although Bessie _can_ cut aluminium, the settings required are far from optimal.
 
@@ -63,7 +63,7 @@ A CNC mill runs a slower spindle with more torque which is much better for handl
 
     It is good practice to first home the Z-Axis so that the head is out of the way of any work-holding equipment. Because the homing speed is very slow, you can drive the head near to the home points manually before homing to save time.
 
-# Off Procedure
+# Off procedure
 
 1. Clean up your mess. Always try to leave the router in better condition than you found it.
 
@@ -71,7 +71,7 @@ A CNC mill runs a slower spindle with more torque which is much better for handl
 
 ***
 
-# Fusion 360 Post Processor
+# Fusion 360 post processor
 
 After creating your toolpaths in Fusion 360, they then need to be converted into G-Code that the router can read. This occurs via a script known as a post-processor.
 
@@ -91,7 +91,7 @@ C:\Users\%username%\AppData\Local\Autodesk\Autodesk Fusion 360\CAM\cache\posts
 
 mach3mill.cps
 
-## Safe Retract
+## Safe retract
 
 ! The default is G28, you likely don't want G28 (yet).
 
@@ -125,7 +125,7 @@ Feed rates and spindle speed can be easily controlled during operation. Be mindf
 
 ***
 
-# Air Pass
+# Air pass
 
 Safely test your G-Code without damaging your stock or the machine.
 
@@ -135,7 +135,7 @@ Raise the spindle above any nearby work-holding hardware (~50mm) and temporarily
 
 ***
 
-# Motor Tuning
+# Motor tuning
 
 These settings have been set to optimise for smooth(er) operation around corners. Consider this a coarse calibration. Prior to adjustment, toolpaths around corners were jerky and violent.
 
@@ -175,7 +175,7 @@ G53 - Goto machine home
 
 ***
 
-# Feeds and Speeds
+# Feeds and speeds
 
 Using tools with a Dia. greater than 6mm will quickly demonstrate Bessie's torque deficit. Consider 6mm Ø tools a functional maximum unless working with particularly soft materials. 
 
