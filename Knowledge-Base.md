@@ -35,7 +35,7 @@ Improved by turning off G28 Safe Retracts at the end of routines, however trigge
 
 ### Data Starving
 
-If you feed gcode to Bessie faster than she's able to process it, Mach 3 will compensate by slowing down the feed rate. This is most apparent when performing adaptive clearing with complex curves and tight tolerances. The many short segments of lines are too much for the router to handle. To overcome this issue decrease tolerances in Fusion 360 to 0.5, this will produce less data intensive curves. The reduced tolerance is not an issue for adaptive clearing when the goal is to remove bulk material as quickly as possible. This may become problematic for performing finishing passes at optimal feedrates.
+If you feed gcode to Bessie faster than she's able to process it, Mach 3 will compensate by slowing down the feed rate. This is most apparent when performing adaptive clearing with complex curves and tight tolerances. The many short segments of lines are too much for the router to process. To overcome this issue, decrease tolerances in Fusion 360 to 0.5, this will produce less data-intensive curves. The reduced tolerance is not an issue for adaptive clearing when the goal is to remove bulk material as quickly as possible. This may become problematic for performing finishing passes at optimal feedrates.
 
 ### G28 Safe retract
 
