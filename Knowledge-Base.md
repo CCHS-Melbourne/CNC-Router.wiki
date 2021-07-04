@@ -113,6 +113,14 @@ Feed rates and spindle speed can be easily controlled during operation. Be mindf
 
 ***
 
+# Air Pass
+
+It's a good idea to test your G-Code before you start cutting. The easiest way to get an idea of whether the router will do what you expect is to do an Air Pass.
+
+Raise the spindle above any nearby work-holding hardware (~50mm) and temporarily zero the Z-height there. Start the operation. You'll quickly get an idea of whether the machine is moving in a way you expect. If not, you just saved yourself some stock.  
+
+***
+
 # Motor Tuning
 
 These settings have been set to optimise for smooth(er) operation around corners. Consider this a coarse calibration. Prior to adjustment, toolpaths around corners were jerky and violent.
