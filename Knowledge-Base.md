@@ -93,7 +93,7 @@ G53 - Goto machine zero
 
 Clearance Height - a set Z distance above the stock defined in your Fusion 360 project 
 
-In the Fusion 360 post-processor setting, there is a setting for **'Safe Retracts'** which gives you the option of G28, G53, or Clearance Height. We typically use Clearance Height which will simply raise the spindle 15mm(default) above the work at the end of a job. You can then jog the head in the Mach3 interface to gain access to your piece. 
+In the Fusion 360 post-processor interface, there is a setting for **'Safe Retracts'** which gives you the option of G28, G53, or Clearance Height. We typically use Clearance Height which will simply raise the spindle 15mm(default) above the work at the end of a job. You can then jog the head in the Mach3 interface to gain access to your piece. 
 
 With G28 selected in the post-processor but not set on the machine, or with G53 enabled, the machine will go to machine home at the end of any job. If you do set it, it goes to a convenient safe place of your choosing. This is of no advantage because typically, the gantry will obstruct access to your work in this position.
 
