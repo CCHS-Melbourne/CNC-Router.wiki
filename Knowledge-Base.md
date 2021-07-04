@@ -39,21 +39,7 @@ If you feed gcode to Bessie faster than she's able to process it, Mach 3 will co
 
 ***
 
-# Safe Retract
 
-G28.1 - Set the G28 location
-
-G28 - Go to safe retract location
-
-G53 - Goto machine zero
-
-Clearance Height - a set Z distance above the stock defined in your Fusion 360 project 
-
-In the Fusion 360 post-processor setting, there is a setting for **'Safe Retracts'** which gives you the option of G28, G53, or Clearance Height. We typically use Clearance Height which will simply raise the spindle 15mm(default) above the work at the end of a job. You can then jog the head in the Mach3 interface to gain access to your piece. 
-
-With G28 selected in the post-processor but not set on the machine, or with G53 enabled, the machine will go to machine home at the end of any job. If you do set it, it goes to a convenient safe place of your choosing. This is of no advantage because typically, the gantry will obstruct access to your work in this position.
-
-You can define a G28 safe retract position with the G28.1 command. This will let you choose where the head moves to at the end of a job instead of machine home.
 
 ***
 
@@ -96,6 +82,22 @@ At the end of the file, there should be an M5 (stop spindle) command which is ab
 C:\Users\%username%\AppData\Local\Autodesk\Autodesk Fusion 360\CAM\cache\posts
 
 mach3mill.cps
+
+## Safe Retract
+
+G28.1 - Set the G28 location
+
+G28 - Go to safe retract location
+
+G53 - Goto machine zero
+
+Clearance Height - a set Z distance above the stock defined in your Fusion 360 project 
+
+In the Fusion 360 post-processor setting, there is a setting for **'Safe Retracts'** which gives you the option of G28, G53, or Clearance Height. We typically use Clearance Height which will simply raise the spindle 15mm(default) above the work at the end of a job. You can then jog the head in the Mach3 interface to gain access to your piece. 
+
+With G28 selected in the post-processor but not set on the machine, or with G53 enabled, the machine will go to machine home at the end of any job. If you do set it, it goes to a convenient safe place of your choosing. This is of no advantage because typically, the gantry will obstruct access to your work in this position.
+
+You can define a G28 safe retract position with the G28.1 command. This will let you choose where the head moves to at the end of a job instead of machine home.
 
 ***
 
