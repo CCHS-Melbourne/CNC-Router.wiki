@@ -37,15 +37,17 @@ Improved by turning off G28 Safe Retracts at the end of routines, however trigge
 
 If you feed gcode to Bessie faster than she's able to process it, Mach 3 will compensate by slowing down the feed rate. This is most apparent when performing adaptive clearing with complex curves and tight tolerances. The many short segments of lines are too much for the router to process. To overcome this issue, decrease tolerances in Fusion 360 to 0.5, this will produce less data-intensive curves. The reduced tolerance is not an issue for adaptive clearing when the goal is to remove bulk material as quickly as possible. This may become problematic for performing finishing passes at optimal feedrates.
 
-### Safe retract
+***
 
-G28.1 - command to set the G28 position.
+# Safe Retract
 
-G28 - Go to safe retract
+G28.1 - Set the G28 location
+
+G28 - Go to safe retract location
 
 G53 - Goto machine zero
 
-Clearance Height - a Z distance above the stock defined in your Fusion 360 project 
+Clearance Height - a set Z distance above the stock defined in your Fusion 360 project 
 
 In the Fusion 360 post-processor setting, there is a setting for **'Safe Retracts'** which gives you the option of G28, G53, or Clearance Height. We typically use Clearance Height which will simply raise the spindle 15mm(default) above the work at the end of a job. You can then jog the head in the Mach3 interface to gain access to your piece. 
 
