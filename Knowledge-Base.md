@@ -35,7 +35,7 @@ Triggering the estop by opening the doors may be a contributing factor.
 
 ### Data Starving
 
-If you feed gcode to Bessie faster than she's able to process it, Mach 3 will compensate by slowing down the feed rate. This is most apparent when performing adaptive clearing with complex curves and tight tolerances. The many short segments of lines are too much for the router to process. To overcome this issue, decrease tolerances in Fusion 360 to 0.5, this will produce less data-intensive curves. The reduced tolerance is not an issue for adaptive clearing when the goal is to remove bulk material as quickly as possible. This may become problematic for performing finishing passes at optimal feedrates.
+If you feed G-Code to Bessie faster than she's able to process it, Mach 3 will compensate by slowing down the feed rate. This is most apparent when performing adaptive clearing with complex curves and tight tolerances. The many short segments of lines are too much for the router to process. To overcome this issue, decrease tolerances in Fusion 360 to 0.5, this will produce less data-intensive curves. The reduced tolerance is not an issue for adaptive clearing when the goal is to remove bulk material as quickly as possible. This may become problematic for performing finishing passes at optimal feedrates.
 
 ***
 
@@ -71,7 +71,7 @@ We _may soon_ have an improved post-processor that deals with some of these issu
 
 If you don't use the improved post-processor, and without manually changing the code, Bessie's initial move will be to make a b-line for the first operation from wherever the head is currently located. If that is at Z0, that path will be along the surface of the stock (assuming you set the Z0 at the surface of the stock). Therefore it is advised to raise the Z-height to around clearance height to avoid marking the surface or damaging the tool.
 
-At the end of the file, there should be an M5 (stop spindle) command which is absent. The GCode can be easily modified to include this.
+At the end of the file, there should be an M5 (stop spindle) command which is absent. The G-Code can be easily modified to include this.
 
 ### Fusion 360 - Location of Mach3 Post-Processor File:
 
@@ -107,7 +107,7 @@ Tab - Open jog control
 
 After each time the e-stop is triggered, the bottom most button on the estop needs to be pressed. The **Reset** button in the Mach3 interface then will need to be pressed a number of times to clear all errors. 
 
-If you pause a feed and then restart the code from the current position the spindle won't restart. Before restarting, manually enter the appropriate G-codes to start the spindle in the second tab.
+If you pause a feed and then restart the code from the current position the spindle won't restart. Before restarting, manually enter the appropriate G-Codes to start the spindle in the second tab.
 
 Feed rates and spindle speed can be easily controlled during operation. Be mindful of the 21000 RPM limit and associated known issue if increasing spindle speed.
 
@@ -135,13 +135,13 @@ Settings:
 
 ***
 
-# G-code
+# G-Code
 
-G-code is a common language used for controlling CNC machines of all types, including Bessie. It's saved in a basic text format which is relatively easy to read. It is very useful to have a basic understanding of how it works, and to know the most common commands.
+G-Code is a common language used for controlling CNC machines of all types, including Bessie. It's saved in a basic text format which is relatively easy to read. It is very useful to have a basic understanding of how it works, and to know the most common commands.
 
-A [useful article](https://howtomechatronics.com/tutorials/g-code-explained-list-of-most-important-g-code-commands/) explaining G-code structure and usage.
+A [useful article](https://howtomechatronics.com/tutorials/g-code-explained-list-of-most-important-g-code-commands/) explaining G-Code structure and usage.
 
-G-code can be entered directly into the Mach3 terminal.
+G-Code can be entered directly into the Mach3 terminal.
 
 S10000 M3
 
