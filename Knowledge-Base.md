@@ -135,15 +135,19 @@ A [useful article](https://howtomechatronics.com/tutorials/g-code-explained-list
 
 G-code can be entered directly into the Mach3 terminal.
 
-S2000 M3
+S10000 M3
 
-S2000 = set spindle speed to 2000rpm
+S10000 = set spindle speed to 10000RPM (not actually 10000RPM due to known RPM issue)
 
 M3 = Start
 
 M5 = Stop
 
 G28.1 X## Y## Z## = Set G28 Home position
+
+G28 - Go to safe retract location (or machine home if not set)
+
+G53 - Goto machine home
 
 ***
 
