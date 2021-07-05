@@ -157,7 +157,7 @@ G-Code is a common language used for controlling CNC machines of all types, incl
 
 A [useful article](https://howtomechatronics.com/tutorials/g-code-explained-list-of-most-important-g-code-commands/) explaining G-Code structure and usage.
 
-G-Code can be entered directly into the Mach3 terminal.
+G-Code can be entered directly into the Mach3 terminal in the second tab.
 
 S10000 M3
 
