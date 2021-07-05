@@ -115,9 +115,11 @@ You can define a G28 safe retract position with the G28.1 command. This will let
 
 # Mach3
 
+Mach3 is the software used to control the router.
+
 Tab - Open jog control
 
-After each time the e-stop is triggered, the bottom most button on the estop needs to be pressed. The **Reset** button in the Mach3 interface then will need to be pressed a number of times to clear all errors. 
+After each time the e-stop is triggered, the bottom most button on the estop needs to be pressed. The **Reset** button in the Mach3 interface then will need to be pressed a number of times to clear each error. Multiple errors are produced each time an E-Stop is triggered. 
 
 If you pause a feed and then restart the code from the current position the spindle won't restart. Before restarting, manually enter the appropriate G-Codes to start the spindle in the second tab.
 
