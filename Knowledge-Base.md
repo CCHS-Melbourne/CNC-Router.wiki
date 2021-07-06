@@ -209,6 +209,6 @@ The change from flood cooling was made to allow for wood to be cut on the router
 
 # Climb vs conventional
 
-![Climb vs Conventional](http://trade.aliexpress.com/issue/issueDetail.htm?issueId=7100563202664616)
+![Climb vs Conventional](https://raw.githubusercontent.com/CCHS-Melbourne/CNC-Router/master/Wiki%20Resources/Climb%20vs%20Conventional.jpg)
 
 
