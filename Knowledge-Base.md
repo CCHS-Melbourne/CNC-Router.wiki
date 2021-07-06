@@ -206,3 +206,9 @@ Keep it slow. 1000mm/m or less to avoid chip-out.
 Bessie is currently set up with an MQL (Minimum Quantity Lubricant) coolant setup. The system provides a limited mist of coolant at the tool and part through a nozzle. A venturi spray mist block (thanks Phil) is mounted next to the spindle. As air from the compressor passes through the block, it draws coolant into the block and expels it out through the nozzle as a mist. A thumb-screw controls the air flow and subsequent mist characteristics. Only a limited amount of fluid is required to provide adequate cooling, you should be looking for a consistent low flow when setting the flow rate.
   
 The change from flood cooling was made to allow for wood to be cut on the router. Previously organic material could not be cut as it would foul the cycled flood coolant system. MQL has no such limitation because the coolant is not cycled.
+
+# Climb vs conventional
+
+![Climb vs Conventional](http://trade.aliexpress.com/issue/issueDetail.htm?issueId=7100563202664616)
+
+
