@@ -207,7 +207,7 @@ Bessie is currently set up with an MQL (Minimum Quantity Lubricant) coolant setu
   
 The change from flood cooling was made to allow for wood to be cut on the router. Previously organic material could not be cut as it would foul the cycled flood coolant system. MQL has no such limitation because the coolant is not cycled.
 
-# Climb vs conventional
+# Climb vs conventional milling
 
 ![Climb vs Conventional](https://raw.githubusercontent.com/CCHS-Melbourne/CNC-Router/master/Wiki%20Resources/Climb%20vs%20Conventional.jpg)
 
