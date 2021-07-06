@@ -211,4 +211,8 @@ The change from flood cooling was made to allow for wood to be cut on the router
 
 ![Climb vs Conventional](https://raw.githubusercontent.com/CCHS-Melbourne/CNC-Router/master/Wiki%20Resources/Climb%20vs%20Conventional.jpg)
 
+There will be setting for climb or conventional for most operations. These settings relate to the direction of the movement of the cut in relation to the rotation of the tool. The diagram above should help explain the difference. 
+
+Typically, you'll want to use conventional milling for most of your material clearing operations. Climb milling is more likely to be used for finishing operations.
+
 
