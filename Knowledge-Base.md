@@ -225,6 +225,6 @@ At a minimum, you should be aware that it's easy to crash the spindle into your 
 
 There will be setting for climb or conventional for most operations. These settings relate to the direction of the movement of the cut in relation to the rotation of the tool. The diagram above should help explain the difference. 
 
-Typically, you'll want to use conventional milling for most of your material clearing operations. Climb milling is more likely to be used for finishing operations.
+Typically, you'll want to use climb milling for most of your operations.
 
 
