@@ -207,6 +207,18 @@ Bessie is currently set up with an MQL (Minimum Quantity Lubricant) coolant setu
   
 The change from flood cooling was made to allow for wood to be cut on the router. Previously organic material could not be cut as it would foul the cycled flood coolant system. MQL has no such limitation because the coolant is not cycled.
 
+***
+
+# Workholding
+
+In order to cut any part, the stock needs to be held secure while this happens. This is called workholding or fixturing. When it comes to figuring out how to cut your part, you also need to know how to hold the stock in place in a way that won't interfere while it's being cut. This sounds simpler than it is until an issue arises.
+
+We generally use table clamps which slot into the channels of the bed, or a vise to hold stock in place. How you set this up is entirely dependent on the operation.
+
+At a minimum, you should be aware that it's easy to crash the spindle into your clamps or the vise. When generating your toolpaths, and setting up your cut, you should be thinking about whether there will be enough clearance to avoid a crash.
+
+***
+
 # Climb vs conventional milling
 
 ![Climb vs Conventional](https://raw.githubusercontent.com/CCHS-Melbourne/CNC-Router/master/Wiki%20Resources/Climb%20vs%20Conventional.jpg)
