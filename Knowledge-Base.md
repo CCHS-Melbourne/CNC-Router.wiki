@@ -86,6 +86,7 @@ If you don't use the improved post-processor, and without manually changing the 
 At the end of the file, there should be an M5 (stop spindle) command which is absent. The G-Code can be manually edited to include this in the line before the M30 (program end) command.
 
 `M5`
+
 `M30`
 
 ### Fusion 360 - Location of Mach3 Post-Processor File:
