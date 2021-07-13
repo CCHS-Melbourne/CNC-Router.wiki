@@ -169,6 +169,8 @@ M5 = Stop
 
 G0 X## Y## Z## - Go to XYX location (absolute)
 
+G0 X+10 (Raise 10mm - add before spindle speed start in G-Code)
+
 G28.1 X## Y## Z## - Set G28 safe retract location
 
 G28 - Go to safe retract location (or machine home if not set)
