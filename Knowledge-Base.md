@@ -89,9 +89,9 @@ Your file will be saved with the extension .tap (the extension is somewhat irrel
 
 ### Fusion 360 - Location of Mach3 Post-Processor File:
 
-C:\Users\%username%\AppData\Local\Autodesk\Autodesk Fusion 360\CAM\cache\posts
+`C:\Users\%username%\AppData\Local\Autodesk\Autodesk Fusion 360\CAM\cache\posts`
 
-mach3mill.cps
+`mach3mill.cps`
 
 ## Safe retract
 
