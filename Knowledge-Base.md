@@ -219,9 +219,9 @@ The change from flood cooling was made to allow for wood to be cut on the router
 
 In order to cut any part, the stock needs to be held secure while this happens. This is called workholding or fixturing. When it comes to figuring out how to cut your part, you also need to know how to hold the stock in place in a way that won't interfere while it's being cut. This sounds simpler than it is until an issue arises.
 
-We generally use table clamps which slot into the channels of the bed, or a vise to hold stock in place. How you set this up is entirely dependent on the operation.
+We generally use table clamps that slot into the channels of the bed, or a vice to hold stock in place. How you set this up is entirely dependent on the operation.
 
-At a minimum, you should be aware that it's easy to crash the spindle into your clamps or the vise. When generating your toolpaths, and setting up your cut, you should be thinking about whether there will be enough clearance to avoid a crash.
+At a minimum, you should be aware that it's easy to crash the spindle into your clamps or the vice. When generating your toolpaths, and when setting up your cut, you should be thinking about whether there will be enough clearance to avoid a crash.
 
 ***
 
