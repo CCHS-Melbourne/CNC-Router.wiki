@@ -171,7 +171,7 @@ G-Code can be entered directly into the Mach3 terminal in the second tab.
 
 `G0 X## Y## Z## - Go to XYX location (absolute)`
 
-`G0 X+10 (Raise 10mm - add before spindle speed start in G-Code)`
+`G0 X+10 (Raise 10mm - add before spindle start in G-Code)`
 
 `G28.1 X## Y## Z## - Set G28 safe retract location`
 
