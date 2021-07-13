@@ -135,7 +135,9 @@ Safely test your G-Code without damaging your stock or the machine.
 
 It's a good idea to test your G-Code before you start cutting. The easiest way to get an idea of whether the router will do what you expect is to do an Air Pass.
 
-Raise the spindle above any nearby work-holding hardware (~50mm) and temporarily zero the Z-height there. Start the operation. You'll quickly get an idea of whether the machine is moving in a way you expect. If not, you just saved yourself some stock.  
+Raise the spindle above any nearby work-holding hardware (~50mm) and temporarily zero the Z-height there. Start the operation. You'll quickly get an idea of whether the machine is moving in a way you expect. If not, you just saved yourself some stock, or the spindle, or the tool, or time...
+
+If you have already zeroed the Z-height, you can manually enter `G0 Z+50` to raise the head 50mm. This will allow you to reverse the operation if you are satisfied with how the machine is moving during the air pass.
 
 ***
 
