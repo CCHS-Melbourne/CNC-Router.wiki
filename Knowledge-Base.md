@@ -81,7 +81,7 @@ It is important when setting up your output to change the **G28 Safe Retract** s
 
 We _may soon_ have an improved post-processor that deals with some of these issues. It _will be_ located in the code section of the wiki.
 
-If you don't use the improved post-processor, and without manually changing the code, Bessie's initial move will be to make a b-line for the first operation from wherever the head is currently located. If that is at Z0, that path will be along the surface of the stock (assuming you set the Z0 at the surface of the stock). Therefore it is advised to raise the Z-height to around clearance height to avoid marking the surface or damaging the tool. Alternatively, you can manually add G0 Z+10 immediately above the S13000 M3 start spindle command in your G-Code.
+If you don't use the improved post-processor, and without manually changing the code, Bessie's initial move will be to make a b-line for the first operation from wherever the head is currently located. If that is at Z0, that path will be along the surface of the stock (assuming you set the Z0 at the surface of the stock). Therefore it is advised to raise the Z-height to around clearance height to avoid marking the surface or damaging the tool. Alternatively, you can manually add `G0 Z+10` immediately above the `S13000 M3` start spindle command in your G-Code.
 
 At the end of the file, there should be an M5 (stop spindle) command which is absent. The G-Code can be manually edited to include this in the line before the M30 (program end) command.
 
