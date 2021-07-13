@@ -85,6 +85,8 @@ If you don't use the improved post-processor, and without manually changing the 
 
 At the end of the file, there should be an M5 (stop spindle) command which is absent. The G-Code can be manually edited to include this in the line before the M30 (program end) command.
 
+Your file will be saved with the extension .tap (the extension is somewhat irrelevant as the file is a basic text format). Make sure that when you try to load the file in Mach3 that you are looking for the right format.
+
 ### Fusion 360 - Location of Mach3 Post-Processor File:
 
 C:\Users\%username%\AppData\Local\Autodesk\Autodesk Fusion 360\CAM\cache\posts
