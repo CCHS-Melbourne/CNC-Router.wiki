@@ -29,9 +29,7 @@ The spindle loses torque as RPM decreases - will cut "best" at high RPM, though 
 
 ### Losing zero position
 
-Bessie will lose accurate zero position under certain conditions. This currently makes operations with multiple tools or stock orientations very difficult.
-
-Triggering the estop by opening the doors may be a contributing factor.
+Working theory that it's a product of poor workholding.
 
 ### Data starvation
 
