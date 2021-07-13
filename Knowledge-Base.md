@@ -39,7 +39,7 @@ This is thought to be related to the USB to COM port adapter.
 
 ### Bessie is not a mill
 
-The primary difference between a router and a mill is spindle speed and rigidity of the machine. A router typically has a higher spindle speed and is generally more appropriate for softer materials. As such, Bessie is not well equipped to handle aluminium. Although Bessie _can_ cut aluminium, the settings required are far from optimal.
+The primary difference between a router and a mill is spindle speed, torque, and rigidity of the machine. A router typically has a higher spindle speed and is generally more appropriate for softer materials. As such, Bessie is not well equipped to handle aluminium. Although Bessie _can_ cut aluminium, the settings required are far from optimal.
 
 A CNC mill runs a slower spindle with more torque which is much better for handling the slower cutting speeds and loads associated with metals.  
 
