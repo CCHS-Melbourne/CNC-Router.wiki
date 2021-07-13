@@ -57,9 +57,9 @@ A CNC mill runs a slower spindle with more torque which is much better for handl
 
     If you proceed in the next step to home all axis, the head will take the most direct path to 0 on each axis regardless of what is on the bed in the order Z, Y, then X. Make sure that nothing is in the router's path.
 
-4. Home all axis
+4. Home all axis (Ref all home)
 
-    Without homing, Bessie will assume that wherever she is when turned on is 0,0,0. 'Soft limits' typically prevent the steppers from driving past the physical limits of the machine. If you run code without first homing, soft limits will not be correctly applied. Crashes into the bed and beyond X-Max and Y-Max become possible.
+    Without homing, Bessie will assume that wherever she is when turned on is 0,0,0. 'Soft limits' typically prevent the steppers from driving past the physical limits of the machine. If you run code without first homing, soft limits will not be correctly applied. Crashes into the bed and beyond X-Max and Y-Max become possible. 
 
     It is good practice to first home the Z-Axis so that the head is out of the way of any work-holding equipment. Because the homing speed is very slow, you can drive the head near to the home points manually before homing to save time.
 
