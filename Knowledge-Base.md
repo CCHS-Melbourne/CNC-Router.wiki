@@ -55,7 +55,7 @@ A CNC mill runs a slower spindle with more torque which is much better for handl
 
 3. Make sure that the bed is clear of obstructions
 
-    If you proceed in the next step to home all axis, the head will take the most direct path to 0 on each axis regardless of what is on the bed. Make sure that nothing is in the router's path.
+    If you proceed in the next step to home all axis, the head will take the most direct path to 0 on each axis regardless of what is on the bed in the order Z, Y, then X. Make sure that nothing is in the router's path.
 
 4. Home all axis
 
