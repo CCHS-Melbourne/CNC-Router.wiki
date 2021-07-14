@@ -225,6 +225,17 @@ We generally use table clamps that slot into the channels of the bed, or a vice 
 
 At a minimum, you should be aware that it's easy to crash the spindle into your clamps or the vice. When generating your toolpaths, and when setting up your cut, you should be thinking about whether there will be enough clearance to avoid a crash.
 
+![Table Clamp - Typical](https://raw.githubusercontent.com/CCHS-Melbourne/CNC-Router/master/Wiki%20Resources/Workholding%20-%20Table%20Clamp%2001.jpg)
+
+Above is a typical table clamp setup. Note that the heel of the clamp should be raised higher than the top of the stock. An aluminium piece is set under the bolt to spread the load so the bolt doesn't dig into the surface of the bed. The wingnuts should be very tight.
+
+Underneath the stock is waste material so that the tool can pass all the way through stock without making the bed. 
+
+![Table Clamp - Close Up](https://raw.githubusercontent.com/CCHS-Melbourne/CNC-Router/master/Wiki%20Resources/Workholding%20-%20Table%20Clamp%2002.jpg)
+
+Another shot of the table clamp. Ideally the aluminium block would be more centered under the head of the bolt. In this case the router path was very close to table clamp. The risk of crashing the spindle into workholding is high. Fortunately in this case the stickout of the tool was large enough that the spindle could pass over the clamp.
+
+
 ***
 
 # Climb vs conventional milling
