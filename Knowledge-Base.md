@@ -267,7 +267,7 @@ Typically, you'll want to use climb milling for most operations.
 
 ***
 
-# Cycle-Start Checklist
+# Cycle-start checklist
 
 ### Fusion 360
 
