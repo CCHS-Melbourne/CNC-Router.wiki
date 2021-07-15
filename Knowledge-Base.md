@@ -61,8 +61,6 @@ A CNC mill runs a slower spindle with more torque which is much better for handl
 
     Without homing, Bessie will assume that wherever she is when turned on is 0,0,0. 'Soft limits' typically prevent the steppers from driving past the physical limits of the machine. If you run code without first homing, soft limits will not be correctly applied. Crashes into the bed and beyond X-Max and Y-Max become possible. 
 
-    It is good practice to first home the Z-Axis so that the head is out of the way of any work-holding equipment. Because the homing speed is very slow, you can drive the head near to the home points manually before homing to save time.
-
 # Off procedure
 
 1. Clean up your mess. Always try to leave the router in better condition than you found it.
