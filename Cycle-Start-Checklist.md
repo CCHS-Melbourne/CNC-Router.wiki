@@ -10,7 +10,7 @@
 
 * G-Code includes a `G0 Z+10` before the spindle start operation
 
-* G-Code includes `M5` spindle stop immediately before the `M30` end program at the end
+* G-Code includes `M5` spindle stop in the line immediately before the `M30` program end
 
 ### Bessie
 
