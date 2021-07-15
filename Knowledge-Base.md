@@ -239,7 +239,7 @@ Another shot of the table clamp. Ideally, the aluminium block would be more cent
 
 Mostly we use tools that fit into spring collets which tighten securely around the tool when the locknut is tightened to the spindle.
 
-The locknut is removed using 2 spanners that are kept near the machine. The direction of the thread is normal, so the nut needs to rotate clockwise to loosen from the spindle.
+The locknut is removed using 2 spanners that are kept near the machine. The direction of the thread is normal, so the nut needs to rotate clockwise to loosen from the spindle (when looking down at the spindle).
 
 To remove the collet from the locknut, slide out the tool, then push the collet to the side to release it from the locknut.
 
