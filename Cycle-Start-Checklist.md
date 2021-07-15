@@ -14,7 +14,7 @@
 
 ### Bessie
 
-* Ref All Home has been performed since being turned on today
+* **Ref All Home** has been performed since being turned on today
 
 * Tool is correctly inserted
 
