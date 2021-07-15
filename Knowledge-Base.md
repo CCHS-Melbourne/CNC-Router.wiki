@@ -279,9 +279,9 @@ Spindle speed, feed rate, and stepover values in your setup is appropriate for t
 
 Safe retract is set to **Clearance Height**
 
-G-Code includes a G0 Z+10 before the spindle start operation.
+G-Code includes a `G0 Z+10` before the spindle start operation.
 
-G-Code includes M5 spindle stop immediately before the M30 end program at the end.
+G-Code includes `M5` spindle stop immediately before the `M30` end program at the end.
 
 ### Bessie
 
