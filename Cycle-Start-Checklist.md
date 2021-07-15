@@ -26,9 +26,9 @@
 
 * **Reset** is green
 
-* Feed rate and spindle speed are set to 100% (or appropriate value)
-
 * X,Y,Z axis are zeroed correctly to your box point
+
+* Feed rate and spindle speed are set to 100% (or appropriate value)
 
 * [Air pass](https://github.com/CCHS-Melbourne/CNC-Router/wiki/Knowledge-Base#air-pass) has been run to confirm that the machine moves as expected, won't crash into workholding
 
