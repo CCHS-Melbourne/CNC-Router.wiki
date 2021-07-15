@@ -24,7 +24,7 @@
 
 ### Mach 3
 
-* Reset is green
+* **Reset** is green
 
 * Feed rate and spindle speed is set to 100%
 
