@@ -1,6 +1,6 @@
 ### Fusion 360
 
-* Box point is correctly set
+* Box point is appropriately set
 
 * Spindle speed, feed rate, and stepover values in your setup is appropriate for the tool and material used
 
@@ -28,7 +28,7 @@
 
 * Feed rate and spindle speed is set to 100%
 
-* X,Y,Z are zeroed correctly to your box point
+* X,Y,Z axis are zeroed correctly to your box point
 
 * [Air pass](https://github.com/CCHS-Melbourne/CNC-Router/wiki/Knowledge-Base#air-pass) has been run to confirm that the machine moves as expected, won't crash into workholding
 
