@@ -25,7 +25,7 @@ Entering 13000 RPM will output 21000 RPM (A limit we consider safe)
 
 **Do not exceed maximum RPM**
 
-The spindle loses torque as RPM decreases - will cut "best" at high RPM, though this is suboptimal.
+The spindle loses torque as RPM decreases - will cut "best" at high RPM, though this is suboptimal for many circumstances.
 
 ### Losing zero position
 
