@@ -247,7 +247,7 @@ To remove the collet from the locknut, slide out the tool, then push the collet 
 
 Select a collet from the set which is the closest fit to your tool.
 
-![Collet Insertion](https://raw.githubusercontent.com/CCHS-Melbourne/CNC-Router/master/Wiki%20Resources/Collet%20Insertion.jpg)
+![Collet Insertion](https://raw.githubusercontent.com/CCHS-Melbourne/CNC-Router/master/Wiki%20Resources/Collet%20Insertion%20-%20Invert.jpg)
 
 With the collet tilted, locate the groove of the collet over the eccentric ring in the base of the locknut. Then push the collet all the way in. It should give you a positive click and leave the face of the collet flush with the face of the locknut.
 
