@@ -26,7 +26,7 @@
 
 * **Reset** is green
 
-* Feed rate and spindle speed is set to 100%
+* Feed rate and spindle speed are set to 100% (or appropriate value)
 
 * X,Y,Z axis are zeroed correctly to your box point
 
