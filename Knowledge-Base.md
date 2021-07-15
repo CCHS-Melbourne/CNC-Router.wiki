@@ -301,7 +301,7 @@ X,Y,Z are zeroed correctly to your box point
 
 Run an [air pass](https://github.com/CCHS-Melbourne/CNC-Router/wiki/Knowledge-Base#air-pass) to confirm that the machine moves as expected, won't crash into workholding
 
-## **Cycle Start**
+## **Start cycle**
 
 
 
