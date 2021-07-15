@@ -1,5 +1,3 @@
-# Cycle-start checklist
-
 ### Fusion 360
 
 Box point is correctly set
