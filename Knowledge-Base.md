@@ -119,11 +119,11 @@ Mach3 is the software used to control the router.
 
 Tab - Open jog control
 
-After each time the e-stop is triggered, the bottom most button on the E-Stop needs to be pressed (if the button is pressed to quickly it may not register). The **Reset** button in the Mach3 interface then will need to be pressed a number of times to clear each error. Multiple errors are produced each time an E-Stop is triggered. 
+After each time the E-Stop is triggered, the bottom-most button on the E-Stop needs to be pressed (if the button is pressed to quickly it may not register) to reset the E-Stop. The **Reset** button in the Mach3 interface then will need to be pressed a number of times to clear each error. Multiple errors are produced each time an E-Stop is triggered. 
 
 If you pause a feed and then restart the code from the current position the spindle won't restart. Before restarting, manually enter the appropriate G-Codes to start the spindle in the second tab.
 
-Feed rates and spindle speed can be easily controlled during operation. Be mindful of the 24000 RPM limit and associated known issue if increasing spindle speed.
+Feed rates and spindle speed can be easily controlled during operation. Be mindful of the 24000 RPM limit and associated known issue if increasing spindle speed. Check these settings before cycle-start to make sure that the feed rate and spindle speed have not been changed / is appropriate.
 
 ***
 
