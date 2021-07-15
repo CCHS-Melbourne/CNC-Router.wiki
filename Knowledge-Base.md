@@ -93,7 +93,7 @@ Your post-processed file will be saved with the extension .tap. The extension is
 
 ## Safe retract
 
-! The default is G28, you likely don't want G28 (yet).
+**! The default is G28, you likely don't want G28 (yet).**
 
 `G28.1 - Set the G28 location`
 
