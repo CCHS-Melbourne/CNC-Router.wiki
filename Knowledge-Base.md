@@ -233,8 +233,29 @@ Underneath the stock is waste material so that the tool can pass all the way thr
 
 ![Table Clamp - Close Up](https://raw.githubusercontent.com/CCHS-Melbourne/CNC-Router/master/Wiki%20Resources/Workholding%20-%20Table%20Clamp%2002.jpg)
 
-Another shot of the table clamp. Ideally the aluminium block would be more centered under the head of the bolt. In this case the router path was very close to table clamp. The risk of crashing the spindle into workholding is high. Fortunately in this case the stickout of the tool was large enough that the spindle could pass over the clamp.
+Another shot of the table clamp. Ideally, the aluminium block would be more centred under the head of the bolt. In this case, the router path was very close to the table clamp. The risk of crashing the spindle into workholding is high. Fortunately in this case the stickout of the tool was large enough that the spindle could pass over the clamp.
 
+***
+
+# Changing tools
+
+Mostly we use tools that fit into spring collets which tighten securely around the tool when the locknut is tightened to the spindle.
+
+The locknut is removed using 2 spanners that are kept near the machine. The direction of the thread is normal, so the nut needs to rotate clockwise to loosen from the spindle.
+
+To remove the collet from the locknut, slide out the tool, then push the collet to the side to release it from the locknut.
+
+Select a collet from the set which is the closest fit to your tool.
+
+![Collet Insertion](https://raw.githubusercontent.com/CCHS-Melbourne/CNC-Router/master/Wiki%20Resources/Collet%20Insertion.jpg)
+
+With the collet tilted, locate the groove of the collet over the eccentric ring in the base of the locknut. Then push the collet all the way in. It should give you a positive click and leave the face of the collet flush with the face of the locknut.
+
+Insert the tool into the collet deep enough that the collet can securely grip the shaft, but no so deep that the collet will grip the flutes of your tool. Also, be aware of your stock thickness and whether there is enough stickout to achieve your cut.
+
+Screw the locknut and collet back onto the spindle and tighten with the spanners being careful not to over-tighten. This method is very effective at holding the tool, there is no need to apply excessive force.
+
+Give the spindle a spin by hand to provide a quick visual check that the tool doesn't have excessive runout / isn't misaligned.
 
 ***
 
