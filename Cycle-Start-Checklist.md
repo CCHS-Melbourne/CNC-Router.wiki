@@ -20,9 +20,9 @@
 
 * Stock is securely held in place
 
-### Mach 3
+* Doors are closed, E-Stop is disengaged
 
-* Doors are closed, E-Stop is disengaged 
+### Mach 3
 
 * Reset is green
 
