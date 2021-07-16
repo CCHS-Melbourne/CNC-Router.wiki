@@ -95,11 +95,11 @@ Your post-processed file will be saved with the extension .tap. The extension is
 
 **! The default is G28, you likely don't want G28 (yet).**
 
-`G28.1 - Set the G28 location`
+`G28.1` - Set the G28 location
 
-`G28 - Go to safe retract location (or machine home if not set)`
+`G28` - Go to safe retract location (or machine home if not set)
 
-`G53 - Goto machine home`
+`G53` - Goto machine home
 
 Clearance Height - Raise the spindle a set Z distance above the stock (defined in your Fusion 360 project)
 
@@ -163,23 +163,23 @@ G-Code can be entered directly into the Mach3 terminal in the second tab.
 
 `S10000 M3`
 
-`S10000 = set spindle speed to 10000RPM (not actually 10000RPM due to known RPM issue)`
+`S10000` = set spindle speed to 10000RPM (not actually 10000RPM due to known RPM issue)
 
-`M3 = Start`
+`M3` - Start
 
-`M5 = Stop`
+`M5` - Stop
 
-`G0 X## Y## Z## - Go to XYX location (absolute)`
+`G0 X## Y## Z##` - Go to XYX location (absolute)
 
-`G0 X+10 (Raise 10mm - add before spindle start in G-Code)`
+`G0 X+10` (Raise 10mm - add before spindle start in G-Code)
 
-`G28.1 X## Y## Z## - Set G28 safe retract location`
+`G28.1 X## Y## Z##` - Set G28 safe retract location
 
-`G28 - Go to safe retract location (or machine home if not set)`
+`G28` - Go to safe retract location (or machine home if not set)
 
-`G53 - Goto machine home`
+`G53` - Goto machine home
 
-`M30 - Program end`
+`M30` - Program end
 
 ***
 
