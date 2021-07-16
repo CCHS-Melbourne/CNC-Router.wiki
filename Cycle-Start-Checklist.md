@@ -32,4 +32,4 @@
 
 * [Air pass](https://github.com/CCHS-Melbourne/CNC-Router/wiki/Knowledge-Base#air-pass) has been run to confirm that the machine moves as expected, won't crash into workholding
 
-## **Start cycle**
+### Start cycle
