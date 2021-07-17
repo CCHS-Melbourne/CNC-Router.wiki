@@ -36,8 +36,10 @@
 
 ### Start cycle
 
-* Hand kept near E-Stop
+* Hand kept near E-Stop, closely monitor:
 
-    * Especially during first movements
+    * First movements
     * Initial tool engagement
-    * Subsequent operation type changes 
+    * Subsequent operation type changes
+    * Proximity of spindle to workholding
+    * For movement of stock
