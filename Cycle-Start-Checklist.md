@@ -20,7 +20,9 @@
 
 * Stock is securely held in place
 
-* Doors are closed, E-Stop is disengaged
+* Doors are closed
+
+* E-Stop is disengaged
 
 ### Mach 3
 
