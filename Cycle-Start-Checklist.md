@@ -34,4 +34,5 @@
 
 ### Start cycle
 
-* Hand kept near E-Stop especially during first movements, initial tool engagement, subsequent operation type changes 
+* Hand kept near E-Stop
+    * especially during first movements, initial tool engagement, subsequent operation type changes 
