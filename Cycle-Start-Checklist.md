@@ -16,7 +16,7 @@
 
 * **Ref All Home** has been performed since being turned on today
 
-* Tool is correctly inserted
+* Tool is [correctly inserted](https://github.com/CCHS-Melbourne/CNC-Router/wiki/Knowledge-Base#changing-tools)
 
 * Stock is securely held in place
 
