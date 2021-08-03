@@ -135,7 +135,7 @@ The spindle is grounded and the probe is connected to the Probe pin of the Mach3
 
 To edit the script for the Auto Zero Tool:
 
-`Operator > Edit Button Script > Click the 'Auto Zero Tool' button`
+**Operator** > **Edit Button Script** > Click the '**Auto Zero Tool**' button
 
 
 ***
