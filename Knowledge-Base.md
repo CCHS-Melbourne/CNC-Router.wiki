@@ -77,7 +77,7 @@ We _may soon_ have an improved post-processor that deals with some of these issu
 
 If you don't use the improved post-processor, and without manually changing the code, Bessie's initial move will be to make a b-line for the first operation from wherever the head is currently located. If that is at Z0, that path will be along the surface of the stock (assuming you set the Z0 at the surface of the stock). Therefore it is advised to raise the Z-height to around clearance height to avoid marking the surface or damaging the tool. Alternatively, you can manually add `G0 Z+10` immediately above the `S13000 M3` start spindle command in your G-Code.
 
-At the end of the file, there should be an M5 (stop spindle) command which is absent. The G-Code can be manually edited to include this in the line before the M30 (program end) command.
+At the end of the file, there should be an `M5` (stop spindle) command which is absent. The G-Code can be manually edited to include this in the line before the `M30` (program end) command.
 
 Your post-processed file will be saved with the extension .tap. The extension is somewhat irrelevant as the file is a basic text format. Make sure that when you try to load the file in Mach3 that you are looking for the right format.
 
