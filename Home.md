@@ -6,4 +6,4 @@ Most info is currently in the knowledge base. It contains both high and low-leve
 
 # [Cycle Start Checklist](https://github.com/CCHS-Melbourne/CNC-Router/wiki/Cycle-Start-Checklist)
 
-Check you haven't made any glaring errors before you press **Start Cycle**.
+Check you haven't made any glaring errors before you click **Cycle Start**.
