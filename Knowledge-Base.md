@@ -121,7 +121,7 @@ Press **Tab** to open the jog control interface.
 
 ## E-Stop
 
-After each time the E-Stop is triggered, the bottom-most button on the E-Stop needs to be pressed (if the button is pressed to quickly it may not register) to reset the E-Stop. The **Reset** button in the Mach3 interface then will need to be pressed a number of times to clear each error before it turns green. Multiple errors are produced each time an E-Stop is triggered.
+Twist the E-Stop button to disengage if the button has been hit. After each time the E-Stop is triggered, with the button or by opening the doors, the bottom-most button on the E-Stop needs to be pressed (if the button is pressed too quickly it may not register) to reset the E-Stop. This will enable the machine and light the blue light. The **Reset** button in the Mach3 interface will then need to be pressed a number of times to clear each error before it turns green. Multiple errors are produced each time an E-Stop is triggered.
 
 ## Ref All Home
 
@@ -139,7 +139,7 @@ Feed rates and spindle speed can be easily controlled during operation. Be mindf
 
 ## Auto Z-Zeroing
 
-The Auto Z-Zeroing tool will accurately zero the Z-height at the surface of the stock. This involves placing the Z-Probe on top of the stock, beneath the tool tip, then pressing the **Auto Tool Zero** button. The tool will then lower and touch the probe. Once contact is made, the script will zero the Z-axis and then raise the tool to a clearance height. Before clicking the button, the tool tip needs to be within 20mm of the probe.
+The Auto Z-Zeroing tool will accurately zero the Z-height at the surface of the stock. This involves placing the Z-Probe on top of the stock, beneath the tip of the tool, then pressing the **Auto Tool Zero** button. The tool will then lower and touch the probe. Once contact is made, the script will zero the Z-axis and then raise the tool to a clearance height. Before clicking the button, the tool tip needs to be within 20mm of the probe.
 
 The spindle is grounded and the probe is connected to the Probe pin of the Mach3 controller. In Mach3, this pin triggers the Digitize signal.
 
