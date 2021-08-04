@@ -57,10 +57,6 @@ A CNC mill runs a slower spindle with more torque which is much better for handl
 
 4. Home all axis (Ref all home)
 
-    Click the Ref All Home button. Bessie will return all axis to 0 in the order Z, Y, then X. Home is at the front left with the Z all the way at the top.
-    
-    Without homing, Bessie will assume that wherever she is when turned on is 0,0,0. 'Soft limits' typically prevent the steppers from driving past the physical limits of the machine. If you run code without first homing, soft limits will not be correctly applied. Crashes into the bed and beyond X-Max and Y-Max become possible. 
-
 # Off procedure
 
 1. Clean up your mess. Always try to leave the router in better condition than you found it.
@@ -124,6 +120,12 @@ Press **Tab** to open the jog control interface.
 ## E-Stop
 
 After each time the E-Stop is triggered, the bottom-most button on the E-Stop needs to be pressed (if the button is pressed to quickly it may not register) to reset the E-Stop. The **Reset** button in the Mach3 interface then will need to be pressed a number of times to clear each error. Multiple errors are produced each time an E-Stop is triggered.
+
+## Ref All Home
+
+Click the **Ref All Home** button to return all axis to 0 in the order Z, Y, then X. Home is at the front left with the Z all the way at the top.
+    
+Without homing, Bessie will assume that wherever she is when turned on is 0,0,0. 'Soft limits' typically prevent the steppers from driving past the physical limits of the machine. If you run code without first homing, soft limits will not be correctly applied. Crashes into the bed and beyond X-Max and Y-Max become possible.
 
 ## Feed Stop
 
