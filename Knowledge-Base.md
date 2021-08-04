@@ -115,9 +115,11 @@ You can define a G28 safe retract position with the G28.1 command. This will let
 
 # Mach3
 
-Mach3 is the software used to control the router.
+Mach3 is the software used to control the router. It is deeply configurable and confronting at first, though there is a lot of information available and deep hobbyist support.
 
-**Tab** - Open jog control
+## Jog Control
+
+Press **Tab** to open the jog control interface.
 
 ## E-Stop
 
