@@ -15,7 +15,7 @@ Recommended Toolchain: Fusion 360 -> Mach3
 
 ### RPM
 
-The input value will not match the output speed. The relationship is non-linear.
+The input value (control value) will not match the output speed. The relationship is non-linear.
 
 The spindle is rated to 24000 RPM
 
