@@ -127,7 +127,7 @@ Feed rates and spindle speed can be easily controlled during operation. Be mindf
 
 ***
 
-# Auto Z-Zeroing
+## Auto Z-Zeroing
 
 The Auto Z-Zeroing tool will accurately zero the Z-height at the surface of the stock. This involves placing the Z-Zeroing Probe on top of the stock, beneath the tool tip, then pressing the **Auto Tool Zero** button. The tool will then lower and touch the probe. Once contact is made, the script will zero the Z-axis and then raise the tool to a clearance height. Before clicking the button, the tool tip needs to be within 20mm of the probe.
 
