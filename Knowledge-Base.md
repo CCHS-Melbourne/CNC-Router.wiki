@@ -121,7 +121,7 @@ Press **Tab** to open the jog control interface.
 
 ## E-Stop
 
-After each time the E-Stop is triggered, the bottom-most button on the E-Stop needs to be pressed (if the button is pressed to quickly it may not register) to reset the E-Stop. The **Reset** button in the Mach3 interface then will need to be pressed a number of times to clear each error. Multiple errors are produced each time an E-Stop is triggered.
+After each time the E-Stop is triggered, the bottom-most button on the E-Stop needs to be pressed (if the button is pressed to quickly it may not register) to reset the E-Stop. The **Reset** button in the Mach3 interface then will need to be pressed a number of times to clear each error before it turns green. Multiple errors are produced each time an E-Stop is triggered.
 
 ## Ref All Home
 
