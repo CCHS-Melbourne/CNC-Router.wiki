@@ -228,6 +228,11 @@ Optimal Load: 0.8mm
 
 Keep it slow. 1000mm/m or less to avoid chip-out.
 
+### Plywood
+
+Good results running a 6mm bit at 7000rpm with a feedrate of 6000mm/min with some chipout occurring. 
+Wood chips for bulk removal should be just large enough to fall to the floor if dropped, rather than float down like dust.
+
 ***
 
 # Coolant
