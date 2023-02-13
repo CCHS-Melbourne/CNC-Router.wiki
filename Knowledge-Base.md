@@ -151,7 +151,7 @@ To edit the script for the Auto Zero Tool:
 **Operator** > **Edit Button Script** > Click the '**Auto Zero Tool**' button. The script is some weird visual basic stuff and is riddled with function calls that require the correct numbers to access the right part of the Mach3 control software. 
 
 The current program is below:
-
+```
 Rem Auto Tool Zero Z- Metric Version
 DownStroke = -25 'Set the down stroke to find probe
 DownFeedRate = 100 'Set the down FeedRate
@@ -191,7 +191,7 @@ If CurrentGMode = 0 Then 'if G0 was in effect before then return to it
 	Code "G0"
 End If
 Exit Sub                  
-
+```
 ***
 
 # Air pass
