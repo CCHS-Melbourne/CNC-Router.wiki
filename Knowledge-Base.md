@@ -118,6 +118,8 @@ Mach3 is the software used to control the router. It is deeply configurable and 
 ## Jog Control
 
 Press **Tab** to open the jog control interface.
+Use the arrow keys to jog in the X and Y axes. Press pgup and pgdn to jog in the Z axis. 
+You can adjust the jog speed in the jog controls. 
 
 ## E-Stop
 
@@ -229,7 +231,7 @@ G-Code is a common language used for controlling CNC machines of all types, incl
 
 A [useful article](https://howtomechatronics.com/tutorials/g-code-explained-list-of-most-important-g-code-commands/) explaining G-Code structure and usage.
 
-G-Code can be entered directly into the Mach3 terminal in the second tab.
+G-Code can be entered directly into the Mach3 terminal in the second *'MIDI'* tab.
 
 `S10000 M3`
 
@@ -276,9 +278,12 @@ Optimal Load: 0.8mm
 Keep it slow. 1000mm/m or less to avoid chip-out.
 
 ### Plywood
-
 Good results running a 6mm bit at 7000rpm with a feedrate of 6000mm/min with some chipout occurring. 
+Recent runs with red router bits at spindle speed of '12000rpm' (so, 18000 rpm by the *Graph of input vs output of RPM values*) plunge rates of 200mm/min and feeds of 500mm/min produced nice results on ply.
 Wood chips for bulk removal should be just large enough to fall to the floor if dropped, rather than float down like dust.
+
+### Brass
+Plunge speed of 100mm/min. Feeds of 600mm/min with a 3.175mm endmill works well. Cuts should not have burrs, shavings should have thin curls, or 1mm long chips.
 
 ***
 
