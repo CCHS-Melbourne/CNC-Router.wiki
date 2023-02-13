@@ -139,11 +139,13 @@ Feed rates and spindle speed can be easily controlled during operation. Be mindf
 
 ## Auto Z-Zeroing
 
-The Auto Z-Zeroing tool will accurately zero the Z-height at the surface of the stock. The Z-height is determined by an electrical signal between the spindle and the Z-probe. When the spindle is grounded and the probe is connected to the Probe pin of the Mach3 controller, this pin triggers the Digitize signal in Mach3.
+The Auto Z-Zeroing tool will accurately zero the Z-height at the surface of the stock. The Z-height is determined by an electrical signal between the spindle and the Z-probe. When the spindle is grounded and the probe is connected to the Probe pin of the Mach3 controller, this pin triggers a digital signal in Mach3.
 
-This involves placing the Z-Probe on top of the stock, beneath the tip of the tool, then pressing the **Auto Tool Zero** button. Before clicking the button, the tool tip needs to be within 20mm of the probe.
-
-While zeroing, the tool will lower and touch the probe. Once contact is made, the script will zero the Z-axis and then raise the tool to a clearance height, currently set to 15mm. The program will then end and you can enter the enclosure to remove the Z-probe from beneath the tool.
+# The process: 
+1. place the Z-Probe on top of the stock, beneath the tip of the tool, 
+2. press the **Auto Tool Zero** button. Before clicking the button, the tool tip needs to be jogged within 20mm of the probe.
+3. while zeroing, the tool will lower and touch the probe. Once contact is made, the script will zero the Z-axis and then raise the tool to a clearance height, currently set to 15mm. 
+4. the program will then end and you can enter the enclosure to remove the Z-probe from beneath the tool.
 
 You can edit the auto-zeroing program if you really want, however, keep in mind that you must have a program that works without the requirement for the operator (you) to enter Bessie's enclosure, which would trigger the interlock. For this reason, the current program only descends to the touch pad and rises to stay in the air (instead of descending to the zero height, as some programs do, which in Bessie's case would cause you to drive the tool into the zeroing block).  
 
