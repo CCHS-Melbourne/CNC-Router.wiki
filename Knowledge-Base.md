@@ -141,7 +141,7 @@ Feed rates and spindle speed can be easily controlled during operation. Be mindf
 
 The Auto Z-Zeroing tool will accurately zero the Z-height at the surface of the stock. The Z-height is determined by an electrical signal between the spindle and the Z-probe. When the spindle is grounded and the probe is connected to the Probe pin of the Mach3 controller, this pin triggers a digital signal in Mach3.
 
-# The process: 
+### The zeroing process: 
 1. place the Z-Probe on top of the stock, beneath the tip of the tool, 
 2. press the **Auto Tool Zero** button. Before clicking the button, the tool tip needs to be jogged within 20mm of the probe.
 3. while zeroing, the tool will lower and touch the probe. Once contact is made, the script will zero the Z-axis and then raise the tool to a clearance height, currently set to 15mm. 
@@ -152,7 +152,7 @@ You can edit the auto-zeroing program if you really want, however, keep in mind 
 To edit the script for the Auto Zero Tool:
 **Operator** > **Edit Button Script** > Click the '**Auto Zero Tool**' button. The script is some weird visual basic stuff and is riddled with function calls that require the correct numbers to access the right part of the Mach3 control software. 
 
-The current program is below:
+The current button script is below:
 ```
 Rem Auto Tool Zero Z- Metric Version
 DownStroke = -25 'Set the down stroke to find probe
