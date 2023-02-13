@@ -139,20 +139,65 @@ Feed rates and spindle speed can be easily controlled during operation. Be mindf
 
 ## Auto Z-Zeroing
 
-The Auto Z-Zeroing tool will accurately zero the Z-height at the surface of the stock. This involves placing the Z-Probe on top of the stock, beneath the tip of the tool, then pressing the **Auto Tool Zero** button. The tool will then lower and touch the probe. Once contact is made, the script will zero the Z-axis and then raise the tool to a clearance height. Before clicking the button, the tool tip needs to be within 20mm of the probe.
+The Auto Z-Zeroing tool will accurately zero the Z-height at the surface of the stock. The Z-height is determined by an electrical signal between the spindle and the Z-probe. When the spindle is grounded and the probe is connected to the Probe pin of the Mach3 controller, this pin triggers the Digitize signal in Mach3.
 
-The spindle is grounded and the probe is connected to the Probe pin of the Mach3 controller. In Mach3, this pin triggers the Digitize signal.
+This involves placing the Z-Probe on top of the stock, beneath the tip of the tool, then pressing the **Auto Tool Zero** button. Before clicking the button, the tool tip needs to be within 20mm of the probe.
+
+While zeroing, the tool will lower and touch the probe. Once contact is made, the script will zero the Z-axis and then raise the tool to a clearance height, currently set to 15mm. The program will then end and you can enter the enclosure to remove the Z-probe from beneath the tool.
+
+You can edit the auto-zeroing program if you really want, however, keep in mind that you must have a program that works without the requirement for the operator (you) to enter Bessie's enclosure, which would trigger the interlock. For this reason, the current program only descends to the touch pad and rises to stay in the air (instead of descending to the zero height, as some programs do, which in Bessie's case would cause you to drive the tool into the zeroing block).  
 
 To edit the script for the Auto Zero Tool:
+**Operator** > **Edit Button Script** > Click the '**Auto Zero Tool**' button. The script is some weird visual basic stuff and is riddled with function calls that require the correct numbers to access the right part of the Mach3 control software. 
 
-**Operator** > **Edit Button Script** > Click the '**Auto Zero Tool**' button
+The current program is below:
 
+Rem Auto Tool Zero Z- Metric Version
+DownStroke = -25 'Set the down stroke to find probe
+DownFeedRate = 100 'Set the down FeedRate
+RetractStroke = 5 'Set the retract Stroke
+RetractFeedRate = 100 'Set the retract FeedRate
+
+CurrentFeed = GetOemDRO(818) 'Get the current feedrate to return to later
+CurrentAbsInc = GetOemLED(48) 'Get the current G90/G91 state to return to later
+CurrentGmode = GetOemDRO(819) 'Get the current G0/G1 state to return to later
+
+PlateThickness = 10
+
+If GetOemLed (825)=0 Then 'If contacting is not true || Check to see if the probe is already grounded or faulty
+	DoOEMButton (1010) 'zero the Z axis so the probe move will start from here
+	Code "G4 P2" ' this delay gives me time to get from computer to hold probe in place
+	Code "G90.1 G31 Z" &DownStroke &" F" &DownFeedRate 'probing move
+		While IsMoving() 'wait while it happens
+		Wend
+	'a=GetOEMDRO(180) 'use this call if you want to make conditional statements based on the current Digital Read Out of Bessie's Z-axis
+	'Print(a) 'produces a dialogue box for confirming previous line has accessed the correct DRO
+	
+	Call SetDRO(2, PlateThickness) 'set the Z axis Digital Read Out to whatever is set as plate thickness
+	Code "G4 P0.25" 'Pause for Dro to update.
+	temp= PlateThickness + RetractStroke
+	Code "G1 Z" &temp &" F" &RetractFeedRate 'retract
+		While IsMoving ()
+		Wend	
+	Code "(Z axis is now zeroed)" 'puts this message in the status bar	
+Else
+	Code "(Z-Plate is grounded, check connection and try again)" 'this goes in the status bar if aplicable
+End If
+Code "F" &CurrentFeed 'Returns to prior feed rate
+If CurrentAbsInc = 0 Then 'if G91 was in effect before then return to it
+	Code "G91"
+End If
+If CurrentGMode = 0 Then 'if G0 was in effect before then return to it
+	Code "G0"
+End If
+Exit Sub                  
 
 ***
 
 # Air pass
 
 Safely test your G-Code without damaging your stock or the machine.
+(Also have a peek at the generated tool path in the top right of the first tab of the Mach3 control software).
 
 It's a good idea to test your G-Code before you start cutting. The easiest way to get an idea of whether the router will do what you expect is to do an Air Pass.
 
