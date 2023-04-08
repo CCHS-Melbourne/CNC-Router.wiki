@@ -225,6 +225,13 @@ Settings:
 
 ***
 
+# Backing up Parameters and Settings:
+
+This [link the the Mach3 forum](https://www.machsupport.com/forum/index.php?topic=28103.0) contains info on how to back up settings and profiles.
+
+
+
+
 # G-Code
 
 G-Code is a common language used for controlling CNC machines of all types, including Bessie. It's saved in a basic text format which is relatively easy to read. It is very useful to have a basic understanding of how it works, and to know the most common commands.
