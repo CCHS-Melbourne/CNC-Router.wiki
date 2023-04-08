@@ -115,6 +115,10 @@ You can define a G28 safe retract position with the G28.1 command. This will let
 
 Mach3 is the software used to control the router. It is deeply configurable and confronting at first, though there is a lot of information available and deep hobbyist support in forums throughout the internet.
 
+## Backing up Parameters and Settings:
+
+This [link the the Mach3 forum](https://www.machsupport.com/forum/index.php?topic=28103.0) contains info on how to back up settings and profiles.
+
 ## Jog Control
 
 Press **Tab** to open the jog control interface.
@@ -197,10 +201,6 @@ End If
 Exit Sub                  
 ```
 ***
-
-# Backing up Parameters and Settings:
-
-This [link the the Mach3 forum](https://www.machsupport.com/forum/index.php?topic=28103.0) contains info on how to back up settings and profiles.
 
 # Air pass
 
