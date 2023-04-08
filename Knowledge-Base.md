@@ -198,6 +198,10 @@ Exit Sub
 ```
 ***
 
+# Backing up Parameters and Settings:
+
+This [link the the Mach3 forum](https://www.machsupport.com/forum/index.php?topic=28103.0) contains info on how to back up settings and profiles.
+
 # Air pass
 
 Safely test your G-Code without damaging your stock or the machine.
@@ -224,13 +228,6 @@ Settings:
 | 160 |	8000 | 175 | = Best - Smooth acceleration, no judder. (May need to reduce Acceleration further)
 
 ***
-
-# Backing up Parameters and Settings:
-
-This [link the the Mach3 forum](https://www.machsupport.com/forum/index.php?topic=28103.0) contains info on how to back up settings and profiles.
-
-
-
 
 # G-Code
 
